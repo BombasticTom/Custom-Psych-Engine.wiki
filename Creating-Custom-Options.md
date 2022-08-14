@@ -49,7 +49,9 @@ In order to save an option, you have to write `setDataFromSave('options', *Optio
 
 ### Code Examples
 
-`function onCreatePost()`
-	`initSaveData('options', 'psychenginemods/MyMod');`
-	`debugPrint(getDataFromSave('options', 'easyMode'))`
-`end`
+```
+function onCreatePost()
+	initSaveData('options', 'psychenginemods/MyMod');
+	debugPrint(getDataFromSave('options', 'easyMode'))
+end
+```
