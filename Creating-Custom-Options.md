@@ -7,7 +7,8 @@ In order to create an option, you will need to make an `options` folder inside o
 * Option Description
 * Option Variable (the name your option will be stored as)
 * Option Type
-* (optional) Default Value (if your option doesn't include one, the game will automatically pick one for you)
+* (optional) Default Value (if your option doesn't include one, the game will automatically pick one for you)  
+For starters, Default Value can variate for each option (eg. Bools have true or false, Strings have a string value, Numbers have a number value).  
 
 (each information must go in order)
 
@@ -17,12 +18,11 @@ Options can have various types. Here's a list of currently supported option type
 * Booleans (`bool` in syntax, it can be either True or False)
 * Strings (`string` in syntax, it can contain multiple options)
 * Number Options:
-  1. Integers (`integer` in syntax, numbers without decimals)
-  2. Floats (`float` in syntax, numbers with decimals, always ends with .0)
-  3. Percentage values (`percent` in syntax, can variate from 0% to 100%)
+  * Integers (`integer` in syntax, numbers without decimals)
+  * Floats (`float` in syntax, numbers with decimals, always ends with .0)
+  * Percentage values (`percent` in syntax, can variate from 0% to 100%)
 
-Each of these mentioned option types (except Booleans) have additional values.
-For starters, Default Value can variate for each option (eg. Bools have true or false, Strings have a string value, Numbers have a number value).
+Each of these mentioned option types (except Booleans) have additional values.  
 Now into detail for each of these option types:
 #### Strings
 
